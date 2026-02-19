@@ -1,0 +1,154 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "atlres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""atlres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\DB_Builder.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_MAINDLG DIALOGEX 0, 0, 431, 193
+STYLE DS_SETFONT | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_WINDOWEDGE
+CAPTION "DB Builder"
+FONT 9, "Segoe UI", 0, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_PCAP_DIRECTORY,62,16,97,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "-->",IDC_BUTTON_PCAP_DIRECTORY,163,16,16,15
+    EDITTEXT        IDC_START_DATE,62,63,68,14,ES_AUTOHSCROLL | WS_GROUP
+    EDITTEXT        IDC_END_DATE,62,81,68,14,ES_AUTOHSCROLL | WS_GROUP
+    PUSHBUTTON      "S&can",IDC_BUTTON_SCAN,139,127,40,14
+    EDITTEXT        IDC_DB_FILE,242,16,97,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "-->",IDC_BUTTON_DB_FILE,343,16,16,15
+    CONTROL         "General", IDC_RADIO_GENERAL, "Button", BS_AUTORADIOBUTTON | WS_GROUP, 223, 53, 39, 10
+    CONTROL         "Order Book",IDC_RADIO_ORDERBOOK,"Button",BS_AUTORADIOBUTTON | BS_FLAT,223,65,65,10
+    CONTROL         "SQLite",IDC_RADIO_SQLITE,"Button",BS_AUTORADIOBUTTON | BS_FLAT | WS_GROUP,311,53,35,10
+    CONTROL         "MS Access",IDC_RADIO_ACCESS,"Button",BS_AUTORADIOBUTTON | BS_FLAT,311,68,48,10
+    PUSHBUTTON      "&Save",IDC_BUTTON_CREATEDB,348,127,40,14
+    PUSHBUTTON      "E&xit",IDCANCEL,361,167,50,14
+    GROUPBOX        "PCAP Files",IDC_STATIC,3,3,201,159
+    GROUPBOX        "Database",IDC_STATIC,210,3,201,159
+    CONTROL         "File Directory",IDC_STATIC,"Static",SS_SIMPLE | WS_GROUP,14,19,40,8
+    CONTROL         "Start Date ",IDC_STATIC,"Static",SS_SIMPLE | WS_GROUP,21,63,32,8
+    LTEXT           "dd/mm/yyyy",IDC_STATIC,73,54,46,8
+    CONTROL         "End Date",IDC_STATIC,"Static",SS_SIMPLE | WS_GROUP,21,83,28,8
+    GROUPBOX        "Search Criteria",IDC_STATIC,14,39,165,83,WS_GROUP
+    LTEXT           "Total files found:",IDC_STATIC,17,130,54,8
+    EDITTEXT        IDC_TOT_FILES_FOUND,67,130,54,12,ES_AUTOHSCROLL | ES_READONLY | ES_NUMBER | WS_DISABLED | NOT WS_BORDER | NOT WS_TABSTOP
+    CONTROL         "DB File",IDC_STATIC,"Static",SS_SIMPLE | WS_GROUP,216,19,22,8
+    GROUPBOX        "DB Type",IDC_STATIC,216,40,84,83
+    GROUPBOX        "DB Format",IDC_STATIC,304,40,84,83
+   
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_MAINDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 424
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 186
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_MAINDLG AFX_DIALOG_LAYOUT
+BEGIN
+    0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    100, 100, 0, 0,
+    100, 100, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    100, 100, 0, 0,
+    100, 100, 0, 0,
+    100, 100, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0,
+    0, 0, 0, 0
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
